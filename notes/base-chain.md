@@ -8,3 +8,6 @@ Looked into gas fees and how Base reduces them
 
 ## Entry 32
 Learned about onchain attestations
+
+## Entry 34
+Read about DeFi lending protocols like Aave
