@@ -20,3 +20,6 @@ Read about Coinbase wallet and onchain identity
 
 ## Entry 39
 Studied how oracles like Chainlink work
+
+## Entry 42
+Read about DAO governance and voting mechanisms
