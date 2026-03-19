@@ -5,3 +5,6 @@ Read about DAO governance and voting mechanisms
 
 ## Entry 3
 Learned about onchain attestations
+
+## Entry 6
+Learned about Base chain and its role in L2 scaling
