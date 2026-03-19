@@ -11,3 +11,6 @@ Learned about onchain attestations
 
 ## Entry 15
 Read about zk-proofs and their use cases
+
+## Entry 20
+Explored ENS and onchain identity
