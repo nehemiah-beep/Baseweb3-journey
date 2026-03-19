@@ -23,3 +23,6 @@ Studied how oracles like Chainlink work
 
 ## Entry 42
 Read about DAO governance and voting mechanisms
+
+## Entry 44
+Read about NFT metadata and IPFS storage
