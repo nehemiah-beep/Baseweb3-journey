@@ -17,3 +17,6 @@ Read about zk-proofs and their use cases
 
 ## Entry 31
 Learned about wallet connect and dApp interaction
+
+## Entry 33
+Studied how bridges work between chains
