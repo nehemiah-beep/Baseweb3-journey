@@ -17,3 +17,6 @@ Explored account abstraction on Base
 
 ## Week2 Entry 27
 Learned about decentralized identity solutions
+
+## Week2 Entry 30
+Explored account abstraction on Base
