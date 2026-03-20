@@ -14,3 +14,6 @@ Read about zk-proofs and their use cases
 
 ## Entry 20
 Explored ENS and onchain identity
+
+## Entry 40
+Studied how oracles like Chainlink work
