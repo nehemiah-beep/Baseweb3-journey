@@ -6,3 +6,6 @@ Learned about Base chain and its role in L2 scaling
 
 ## Entry 28
 Studied the difference between L1 and L2 blockchains
+
+## Entry 29
+Read about DeFi lending protocols like Aave
