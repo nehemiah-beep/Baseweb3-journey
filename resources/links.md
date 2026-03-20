@@ -35,3 +35,6 @@ Explored Base bridge and cross chain messaging
 
 ## Week2 Entry 5
 Learned about decentralized storage with IPFS
+
+## Week2 Entry 7
+Studied reentrancy attacks and prevention
