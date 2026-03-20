@@ -17,3 +17,6 @@ Explored ENS and onchain identity
 
 ## Entry 40
 Studied how oracles like Chainlink work
+
+## Week2 Entry 1
+Learned about token vesting contracts
