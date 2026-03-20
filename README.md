@@ -9,3 +9,6 @@ Studied the difference between L1 and L2 blockchains
 
 ## Entry 29
 Read about DeFi lending protocols like Aave
+
+## Entry 43
+Explored Ethereum account abstraction
