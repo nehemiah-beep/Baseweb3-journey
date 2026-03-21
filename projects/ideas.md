@@ -20,3 +20,6 @@ Looked into gas fees and how Base reduces them
 
 ## Week2 Entry 4
 Studied gas optimization techniques in Solidity
+
+## Week2 Entry 10
+Studied Solidity mappings and structs
