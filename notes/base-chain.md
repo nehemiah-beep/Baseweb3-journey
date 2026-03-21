@@ -2,3 +2,6 @@
 
 ## Entry 17
 Studied how bridges work between chains
+
+## Entry 26
+Looked into gas fees and how Base reduces them
