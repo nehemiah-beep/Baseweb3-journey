@@ -8,3 +8,6 @@ Learned about multisig wallets and Gnosis Safe
 
 ## Entry 22
 Read about DeFi lending protocols like Aave
+
+## Entry 23
+Explored how smart contracts work on EVM
