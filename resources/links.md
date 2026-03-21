@@ -44,3 +44,6 @@ Explored multisig wallet implementations
 
 ## Week2 Entry 18
 Studied ERC-721 NFT standard in depth
+
+## Week2 Entry 21
+Explored Base network transaction finality
