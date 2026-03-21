@@ -14,3 +14,6 @@ Explored how smart contracts work on EVM
 
 ## Entry 24
 Read about zk-proofs and their use cases
+
+## Entry 31
+Learned about wallet connect and dApp interaction
