@@ -11,3 +11,6 @@ Learned about onchain attestations
 
 ## Entry 34
 Read about DeFi lending protocols like Aave
+
+## Entry 36
+Explored how smart contracts work on EVM
