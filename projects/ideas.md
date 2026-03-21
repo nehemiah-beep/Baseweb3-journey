@@ -29,3 +29,6 @@ Read about Base ecosystem grants and funding
 
 ## Week2 Entry 44
 Learned about smart contract security best practices
+
+## Week2 Entry 46
+Explored onchain reputation systems
