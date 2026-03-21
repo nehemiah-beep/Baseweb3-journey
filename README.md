@@ -12,3 +12,6 @@ Read about DeFi lending protocols like Aave
 
 ## Entry 43
 Explored Ethereum account abstraction
+
+## Entry 45
+Read about zk-proofs and their use cases
