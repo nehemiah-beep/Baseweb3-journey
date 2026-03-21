@@ -32,3 +32,6 @@ Read about zk-proofs and their use cases
 
 ## Week2 Entry 2
 Explored Base bridge and cross chain messaging
+
+## Week2 Entry 5
+Learned about decentralized storage with IPFS
