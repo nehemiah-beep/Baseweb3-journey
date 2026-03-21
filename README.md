@@ -15,3 +15,6 @@ Explored Ethereum account abstraction
 
 ## Entry 45
 Read about zk-proofs and their use cases
+
+## Week2 Entry 6
+Explored multisig wallet implementations
