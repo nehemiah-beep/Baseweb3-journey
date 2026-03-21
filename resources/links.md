@@ -26,3 +26,6 @@ Read about DAO governance and voting mechanisms
 
 ## Entry 44
 Read about NFT metadata and IPFS storage
+
+## Entry 47
+Read about zk-proofs and their use cases
