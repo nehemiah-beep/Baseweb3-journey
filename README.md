@@ -30,3 +30,6 @@ Explored account abstraction on Base
 
 ## Week2 Entry 23
 Explored Base block explorer and transaction analysis
+
+## Week2 Entry 39
+Read about flash loans and DeFi risks
