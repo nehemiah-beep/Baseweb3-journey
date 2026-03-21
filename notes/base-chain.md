@@ -14,3 +14,6 @@ Read about DeFi lending protocols like Aave
 
 ## Entry 36
 Explored how smart contracts work on EVM
+
+## Entry 41
+Read about NFT metadata and IPFS storage
