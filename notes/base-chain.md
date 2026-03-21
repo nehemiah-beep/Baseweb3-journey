@@ -29,3 +29,6 @@ Learned about smart contract security best practices
 
 ## Week2 Entry 31
 Studied gas optimization techniques in Solidity
+
+## Week2 Entry 35
+Read about NFT royalty standards ERC-2981
