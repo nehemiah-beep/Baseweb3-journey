@@ -8,3 +8,6 @@ Read about DeFi lending protocols like Aave
 
 ## Entry 49
 Learned about Base chain and its role in L2 scaling
+
+## Week2 Entry 3
+Read about NFT royalty standards ERC-2981
