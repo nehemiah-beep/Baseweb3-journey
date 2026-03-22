@@ -26,3 +26,6 @@ Read about Coinbase smart wallet features
 
 ## Week2 Entry 32
 Learned about decentralized identity solutions
+
+## Week2 Entry 34
+Studied gas optimization techniques in Solidity
