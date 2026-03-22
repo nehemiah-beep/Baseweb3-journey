@@ -44,3 +44,6 @@ Explored Base block explorer and transaction analysis
 
 ## Week2 Entry 45
 Learned about decentralized storage with IPFS
+
+## Week2 Entry 50
+Explored Base bridge and cross chain messaging
