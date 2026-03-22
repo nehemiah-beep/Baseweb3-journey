@@ -29,3 +29,6 @@ Learned about smart contract security best practices
 
 ## Week2 Entry 33
 Studied reentrancy attacks and prevention
+
+## Week2 Entry 37
+Read about NFT royalty standards ERC-2981
