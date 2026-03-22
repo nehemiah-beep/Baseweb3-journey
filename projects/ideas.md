@@ -5,3 +5,6 @@ Read about Coinbase wallet and onchain identity
 
 ## Entry 7
 Read about zk-proofs and their use cases
+
+## Entry 12
+Studied how bridges work between chains
