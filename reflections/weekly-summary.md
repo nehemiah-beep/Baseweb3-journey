@@ -32,3 +32,6 @@ Read about flash loans and DeFi risks
 
 ## Week2 Entry 36
 Explored account abstraction on Base
+
+## Week2 Entry 48
+Explored Base bridge and cross chain messaging
