@@ -29,3 +29,6 @@ Read about Coinbase smart wallet features
 
 ## Week2 Entry 29
 Read about flash loans and DeFi risks
+
+## Week2 Entry 36
+Explored account abstraction on Base
