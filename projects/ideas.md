@@ -23,3 +23,6 @@ Studied gas optimization techniques in Solidity
 
 ## Week2 Entry 10
 Studied Solidity mappings and structs
+
+## Week2 Entry 28
+Read about Base ecosystem grants and funding
