@@ -20,3 +20,6 @@ Studied how oracles like Chainlink work
 
 ## Week2 Entry 1
 Learned about token vesting contracts
+
+## Week2 Entry 26
+Read about Coinbase smart wallet features
