@@ -8,3 +8,6 @@ Learned about onchain attestations
 
 ## Entry 16
 Explored ERC-20 token standards
+
+## Entry 18
+Studied how oracles like Chainlink work
