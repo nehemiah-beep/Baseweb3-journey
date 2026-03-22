@@ -11,3 +11,6 @@ Studied how bridges work between chains
 
 ## Entry 25
 Read about DeFi lending protocols like Aave
+
+## Entry 46
+Looked into gas fees and how Base reduces them
