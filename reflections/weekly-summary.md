@@ -11,3 +11,6 @@ Learned about Base chain and its role in L2 scaling
 
 ## Entry 11
 Studied Base ecosystem projects
+
+## Entry 30
+Studied how bridges work between chains
