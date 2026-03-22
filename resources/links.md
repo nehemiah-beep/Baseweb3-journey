@@ -38,3 +38,6 @@ Learned about decentralized storage with IPFS
 
 ## Week2 Entry 7
 Studied reentrancy attacks and prevention
+
+## Week2 Entry 13
+Explored multisig wallet implementations
