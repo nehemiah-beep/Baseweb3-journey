@@ -3,3 +3,6 @@ Documenting my learning journey into Base and onchain development
 
 ## Entry 10
 Learned about Base chain and its role in L2 scaling
+
+## Entry 28
+Studied the difference between L1 and L2 blockchains
