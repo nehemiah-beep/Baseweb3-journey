@@ -26,3 +26,6 @@ Studied Solidity mappings and structs
 
 ## Week2 Entry 28
 Read about Base ecosystem grants and funding
+
+## Week2 Entry 44
+Learned about smart contract security best practices
