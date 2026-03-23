@@ -18,3 +18,6 @@ Read about zk-proofs and their use cases
 
 ## Week2 Entry 6
 Explored multisig wallet implementations
+
+## Week2 Entry 8
+Explored Base block explorer and transaction analysis
