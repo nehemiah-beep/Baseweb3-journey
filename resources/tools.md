@@ -41,3 +41,6 @@ Explored Base network transaction finality
 
 ## Week2 Entry 42
 Explored Base block explorer and transaction analysis
+
+## Week2 Entry 45
+Learned about decentralized storage with IPFS
