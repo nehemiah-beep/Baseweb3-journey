@@ -29,3 +29,6 @@ Read about NFT metadata and IPFS storage
 
 ## Entry 47
 Read about zk-proofs and their use cases
+
+## Week2 Entry 2
+Explored Base bridge and cross chain messaging
