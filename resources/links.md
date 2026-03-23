@@ -5,3 +5,6 @@ Read about zk-proofs and their use cases
 
 ## Entry 14
 Learned about onchain attestations
+
+## Entry 16
+Explored ERC-20 token standards
