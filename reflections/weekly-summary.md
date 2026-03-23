@@ -23,3 +23,6 @@ Studied reentrancy attacks and prevention
 
 ## Week2 Entry 17
 Learned about token vesting contracts
+
+## Week2 Entry 20
+Read about Coinbase smart wallet features
