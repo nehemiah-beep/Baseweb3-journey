@@ -47,3 +47,6 @@ Studied ERC-721 NFT standard in depth
 
 ## Week2 Entry 21
 Explored Base network transaction finality
+
+## Week2 Entry 25
+Learned about token vesting contracts
