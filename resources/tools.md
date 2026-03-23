@@ -11,3 +11,6 @@ Read about DeFi lending protocols like Aave
 
 ## Entry 23
 Explored how smart contracts work on EVM
+
+## Entry 24
+Read about zk-proofs and their use cases
