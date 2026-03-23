@@ -5,3 +5,6 @@ Studied how bridges work between chains
 
 ## Entry 26
 Looked into gas fees and how Base reduces them
+
+## Entry 32
+Learned about onchain attestations
