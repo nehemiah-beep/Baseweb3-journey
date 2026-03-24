@@ -21,3 +21,6 @@ Explored multisig wallet implementations
 
 ## Week2 Entry 8
 Explored Base block explorer and transaction analysis
+
+## Week2 Entry 11
+Explored Base block explorer and transaction analysis
