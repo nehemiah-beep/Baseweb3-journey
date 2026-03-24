@@ -8,3 +8,6 @@ Read about zk-proofs and their use cases
 
 ## Entry 12
 Studied how bridges work between chains
+
+## Entry 25
+Read about DeFi lending protocols like Aave
