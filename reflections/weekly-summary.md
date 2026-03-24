@@ -8,3 +8,6 @@ Learned about onchain attestations
 
 ## Entry 6
 Learned about Base chain and its role in L2 scaling
+
+## Entry 11
+Studied Base ecosystem projects
