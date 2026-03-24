@@ -26,3 +26,6 @@ Learned about token vesting contracts
 
 ## Week2 Entry 20
 Read about Coinbase smart wallet features
+
+## Week2 Entry 29
+Read about flash loans and DeFi risks
