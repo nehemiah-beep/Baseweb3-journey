@@ -14,3 +14,6 @@ Studied Base ecosystem projects
 
 ## Entry 30
 Studied how bridges work between chains
+
+## Entry 35
+Studied how oracles like Chainlink work
