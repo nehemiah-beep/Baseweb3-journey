@@ -35,3 +35,6 @@ Read about NFT royalty standards ERC-2981
 
 ## Week2 Entry 38
 Read about NFT royalty standards ERC-2981
+
+## Week2 Entry 40
+Explored Base network transaction finality
