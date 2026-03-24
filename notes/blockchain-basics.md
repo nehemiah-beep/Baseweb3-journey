@@ -8,3 +8,6 @@ Studied the difference between L1 and L2 blockchains
 
 ## Entry 13
 Learned about onchain attestations
+
+## Entry 15
+Read about zk-proofs and their use cases
