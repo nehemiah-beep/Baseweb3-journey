@@ -33,3 +33,6 @@ Explored Base block explorer and transaction analysis
 
 ## Week2 Entry 39
 Read about flash loans and DeFi risks
+
+## Week2 Entry 41
+Learned about decentralized storage with IPFS
