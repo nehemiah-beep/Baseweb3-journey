@@ -11,3 +11,6 @@ Explored ERC-20 token standards
 
 ## Entry 18
 Studied how oracles like Chainlink work
+
+## Entry 19
+Read about NFT metadata and IPFS storage
