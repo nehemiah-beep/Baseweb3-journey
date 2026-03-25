@@ -5,3 +5,6 @@ Learned about multisig wallets and Gnosis Safe
 
 ## Entry 9
 Studied the difference between L1 and L2 blockchains
+
+## Entry 13
+Learned about onchain attestations
