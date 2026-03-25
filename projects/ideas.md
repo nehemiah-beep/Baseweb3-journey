@@ -14,3 +14,6 @@ Read about DeFi lending protocols like Aave
 
 ## Entry 46
 Looked into gas fees and how Base reduces them
+
+## Entry 48
+Looked into gas fees and how Base reduces them
