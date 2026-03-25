@@ -35,3 +35,6 @@ Explored onchain reputation systems
 
 ## Week2 Entry 47
 Studied reentrancy attacks and prevention
+
+## Week2 Entry 49
+Explored Base network transaction finality
