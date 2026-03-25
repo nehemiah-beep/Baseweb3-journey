@@ -26,3 +26,6 @@ Studied event logging in smart contracts
 
 ## Week2 Entry 22
 Learned about smart contract security best practices
+
+## Week2 Entry 31
+Studied gas optimization techniques in Solidity
