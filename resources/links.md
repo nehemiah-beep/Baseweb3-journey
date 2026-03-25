@@ -17,3 +17,6 @@ Read about NFT metadata and IPFS storage
 
 ## Entry 37
 Read about Coinbase wallet and onchain identity
+
+## Entry 39
+Studied how oracles like Chainlink work
