@@ -17,3 +17,6 @@ Looked into gas fees and how Base reduces them
 
 ## Entry 48
 Looked into gas fees and how Base reduces them
+
+## Week2 Entry 4
+Studied gas optimization techniques in Solidity
