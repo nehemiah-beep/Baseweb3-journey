@@ -17,3 +17,6 @@ Explored how smart contracts work on EVM
 
 ## Entry 41
 Read about NFT metadata and IPFS storage
+
+## Week2 Entry 15
+Studied reentrancy attacks and prevention
