@@ -26,3 +26,6 @@ Studied Solidity mappings and structs
 
 ## Week2 Entry 14
 Learned about smart contract security best practices
+
+## Week2 Entry 33
+Studied reentrancy attacks and prevention
