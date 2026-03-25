@@ -14,3 +14,6 @@ Read about NFT royalty standards ERC-2981
 
 ## Week2 Entry 24
 Explored account abstraction on Base
+
+## Week2 Entry 27
+Learned about decentralized identity solutions
