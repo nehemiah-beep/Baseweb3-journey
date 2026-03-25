@@ -24,3 +24,6 @@ Explored Base block explorer and transaction analysis
 
 ## Week2 Entry 11
 Explored Base block explorer and transaction analysis
+
+## Week2 Entry 16
+Explored account abstraction on Base
