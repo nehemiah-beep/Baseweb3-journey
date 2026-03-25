@@ -17,3 +17,6 @@ Studied how bridges work between chains
 
 ## Entry 35
 Studied how oracles like Chainlink work
+
+## Week2 Entry 12
+Studied reentrancy attacks and prevention
