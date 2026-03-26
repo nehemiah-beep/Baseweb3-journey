@@ -11,3 +11,6 @@ Learned about Base chain and its role in L2 scaling
 
 ## Week2 Entry 3
 Read about NFT royalty standards ERC-2981
+
+## Week2 Entry 24
+Explored account abstraction on Base
