@@ -23,3 +23,6 @@ Studied reentrancy attacks and prevention
 
 ## Week2 Entry 19
 Studied event logging in smart contracts
+
+## Week2 Entry 22
+Learned about smart contract security best practices
