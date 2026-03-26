@@ -5,3 +5,6 @@ Read about NFT metadata and IPFS storage
 
 ## Entry 21
 Learned about multisig wallets and Gnosis Safe
+
+## Entry 22
+Read about DeFi lending protocols like Aave
