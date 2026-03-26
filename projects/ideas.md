@@ -32,3 +32,6 @@ Learned about smart contract security best practices
 
 ## Week2 Entry 46
 Explored onchain reputation systems
+
+## Week2 Entry 47
+Studied reentrancy attacks and prevention
