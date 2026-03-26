@@ -20,3 +20,6 @@ Studied how oracles like Chainlink work
 
 ## Week2 Entry 12
 Studied reentrancy attacks and prevention
+
+## Week2 Entry 17
+Learned about token vesting contracts
