@@ -41,3 +41,6 @@ Studied reentrancy attacks and prevention
 
 ## Week2 Entry 13
 Explored multisig wallet implementations
+
+## Week2 Entry 18
+Studied ERC-721 NFT standard in depth
