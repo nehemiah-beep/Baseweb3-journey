@@ -20,3 +20,6 @@ Learned about wallet connect and dApp interaction
 
 ## Entry 33
 Studied how bridges work between chains
+
+## Week2 Entry 9
+Studied Solidity mappings and structs
