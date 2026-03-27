@@ -36,3 +36,6 @@ Read about flash loans and DeFi risks
 
 ## Week2 Entry 41
 Learned about decentralized storage with IPFS
+
+## Week2 Entry 43
+Learned about smart contract security best practices
